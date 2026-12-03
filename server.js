@@ -11,7 +11,7 @@ const PORT = process.env.PORT || 3000;
 app.use(express.static('public'));
 app.use(express.json());
 
-let users = []; // Store users' socket IDs and names
+let users = []; // Store users' socket IDs and namesd
 
 io.on('connection', (socket) => {
     console.log('A user connected:', socket.id);
